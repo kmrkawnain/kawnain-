@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajaz Hussain | Tech Innovator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        body {
+            background-color: #1a1a1a;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            background: #111;
+            border-bottom: 2px solid #333;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-weight: bold;
+            letter-spacing: 5px;
+            font-size: 20px;
+            border: 2px solid white;
+            padding: 5px 15px;
+        }
+
+        /* Hero Section - Optimized for Face Visibility */
+        .hero {
+            height: 95vh;
+            background: linear-gradient(to right, rgba(0,0,0,0.8) 30%, rgba(0,0,0,0.1) 100%), 
+                        url('https://kashmirobserver.net/wp-content/uploads/2023/03/Feature-Photo-Ajaz-Hussain-is-a-techie-with-the-cause..jpg');
+            background-size: cover;
+            background-position: center top;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 0 8%;
+        }
+
+        /* Multi-line Typing Animation */
+        .typing-container {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .line {
+            overflow: hidden;
+            white-space: nowrap;
+            border-right: 4px solid white;
+            font-size: 4rem;
+            font-weight: 800;
+            width: 0;
+            text-transform: uppercase;
+            line-height: 1.1;
+        }
+
+        /* Animation Delays for sequence */
+        .line-1 {
+            animation: typing 1s steps(4, end) forwards, blink-caret .75s step-end infinite;
+        }
+
+        .line-2 {
+            animation: typing 1s steps(7, end) 1s forwards, blink-caret .75s step-end infinite;
+        }
+
+        .line-3 {
+            animation: typing 1s steps(8, end) 2s forwards, blink-caret .75s step-end infinite;
+        }
+
+        @keyframes typing {
+            from { width: 0 }
+            to { width: 100% }
+        }
+
+        @keyframes blink-caret {
+            from, to { border-color: transparent }
+            50% { border-color: white; }
+        }
+
+        .hero p {
+            font-size: 1rem;
+            max-width: 450px;
+            line-height: 1.5;
+            margin: 30px 0;
+            color: #efefef;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.9);
+            opacity: 0;
+            animation: fadeIn 1s forwards 3s;
+        }
+
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+
+        .btn {
+            border: 2px solid white;
+            padding: 12px 30px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+            background: rgba(0,0,0,0.7);
+            opacity: 0;
+            animation: fadeIn 1s forwards 3.5s;
+        }
+
+        .btn:hover {
+            background: white;
+            color: black;
+        }
+
+        /* Bento Grid */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2px;
+            background-color: #333;
+        }
+
+        .grid-item {
+            padding: 60px 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 400px;
+        }
+
+        .grid-item h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            border-bottom: 2px solid rgba(255,255,255,0.5);
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        .grid-item p {
+            font-size: 0.9rem;
+            line-height: 1.8;
+            text-transform: uppercase;
+        }
+
+        /* Colors */
+        .bg-blue { background-color: #8fa9dc; }
+        .bg-green { background-color: #a9d18e; }
+        .bg-cyan { background-color: #70adce; }
+        .bg-purple { background-color: #9381bd; }
+        .bg-orange { background-color: #e6a07e; }
+        .bg-yellow { background-color: #dbbc7f; }
+        .bg-navy { background-color: #2f3e5b; }
+        .bg-dark-green { background-color: #729c7a; }
+
+        @media (max-width: 768px) {
+            .line { font-size: 2.5rem; }
+            .hero { background-position: 70% top; } /* Mobile adjust */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">AJAZ HUSSAIN</div>
+        <div class="menu-btn">MENU ☰</div>
+    </header>
+
+    <section class="hero">
+        <div class="typing-container">
+            <div class="line line-1">AJAZ</div>
+            <div class="line line-2">HUSSAIN</div>
+            <div class="line line-3">OFFICIAL</div>
+        </div>
+        <p>Tech-Messiah for the disabled, Innovating Brain-Computer Interfaces through EEG technology.</p>
+        <a href="#" class="btn">DISCOVER INNOVATION →</a>
+    </section>
+
+    <div class="grid-container">
+        <div class="grid-item bg-blue">
+            <h2>EEG Wheelchair</h2>
+            <p>Revolutionary device capturing EEG signals to drive movement without hands.</p>
+        </div>
+        <div class="grid-item bg-green">
+            <h2>BCI Technology</h2>
+            <p>Brain Computer Interface making high-end tech affordable for all.</p>
+        </div>
+        <div class="grid-item bg-cyan">
+            <h2>F1 Tech Club</h2>
+            <p>Founded to promote robotics in Kashmir, connecting students with global experts.</p>
+        </div>
+        <div class="grid-item bg-purple">
+            <h2>Smart Mapping</h2>
+            <p>Autonomous virtual mapping allowing users to reach spots via smart interface.</p>
+        </div>
+        <div class="grid-item bg-orange">
+            <h2>Medical Ethics</h2>
+            <p>Innovating with doctors to ensure safety in bio-mechatronic solutions.</p>
+        </div>
+        <div class="grid-item bg-yellow">
+            <h2>Future Vision</h2>
+            <p>"Medical breakthroughs must be available to all."</p>
+        </div>
+        <div class="grid-item bg-navy">
+            <h2>NIT Srinagar</h2>
+            <p>Incubated expert researching advanced BCI systems at NIT Srinagar.</p>
+        </div>
+        <div class="grid-item bg-dark-green">
+            <h2>Contact</h2>
+            <p>FOR COLLABORATIONS:<br><strong>AJAZ@F1TECHCLUB.COM</strong></p>
+        </div>
+    </div>
+
+</body>
+</html>
